@@ -8,7 +8,7 @@ permalink: /es/
 
 [Українська]({{ '/' | relative_url }}) · [English]({{ '/en/' | relative_url }}) · [Polski]({{ '/pl/' | relative_url }}) · [Deutsch]({{ '/de/' | relative_url }}) · **Español** · [Français]({{ '/fr/' | relative_url }}) · [Português (Brasil)]({{ '/pt-br/' | relative_url }}) · [Türkçe]({{ '/tr/' | relative_url }}) · [Eliminar cuenta]({{ '/delete-account/' | relative_url }})
 
-**Última actualización:** 3 de diciembre de 2026  
+**Última actualización:** 15 de diciembre de 2026  
 **Desarrollador:** {{ site.developer }}  
 **Contacto para consultas sobre datos:** [{{ site.contact_email }}](mailto:{{ site.contact_email }})
 
@@ -18,7 +18,7 @@ Esta política explica qué datos trata la aplicación MyGymOn para Android (paq
 
 - Tus entrenamientos, programas, peso y perfil se **guardan solo en tu teléfono**.
 - Iniciar sesión con Google solo es necesario **para las funciones de amigos** (ranking, solicitudes, ánimos). La app funciona por completo sin ello.
-- La app **no tiene anuncios** ni SDK de analítica o publicidad. Si esto cambia, actualizaremos esta política antes de publicar esa versión.
+- La versión gratuita muestra **anuncios de Google AdMob** (nunca durante un entrenamiento). La suscripción anual **MyGymOn Pro** los elimina. Pedimos tu consentimiento donde la ley lo exige. Consulta la sección 5.
 - No vendemos tus datos.
 
 ## 2. Datos que se quedan en el dispositivo
@@ -49,27 +49,36 @@ Base jurídica (RGPD): prestar la función que eliges usar al iniciar sesión (a
 - **Notificaciones**: solo recordatorios locales de entrenamiento.
 - **Vibración**: respuesta durante entrenamientos y recordatorios.
 - **Internet**: para las funciones de amigos y Google Play.
+- **ID de publicidad**: lo usa Google AdMob para mostrar y medir anuncios (solo versión gratuita). Puedes restablecerlo o eliminarlo en los ajustes de Android.
 
-## 5. Compras
+## 5. Publicidad y consentimiento
+
+La versión gratuita muestra anuncios de **Google AdMob**: banners en pantallas de consulta (nunca durante un entrenamiento), tarjetas nativas en Historial y Progreso, un vídeo opcional con recompensa que desbloquea algunas funciones Pro durante 24 horas y un anuncio a pantalla completa que puede aparecer tras terminar un entrenamiento. La suscripción anual **MyGymOn Pro** elimina todos los anuncios.
+
+Para mostrar y medir anuncios, Google AdMob y sus socios pueden recopilar y tratar el identificador de publicidad de tu dispositivo, la dirección IP (ubicación aproximada), información del dispositivo y de la app, interacciones con anuncios y diagnósticos. No damos a los anunciantes acceso a tus entrenamientos, perfil, peso ni datos de amigos.
+
+En el EEE, el Reino Unido y Suiza, y donde la ley lo exija, pedimos tu consentimiento mediante la User Messaging Platform de Google antes de solicitar anuncios. Puedes cambiar tu elección en cualquier momento en la app (Ajustes → Privacidad de anuncios). Donde se apliquen leyes estatales de EE. UU., puedes elegir «No vender ni compartir mis datos» del mismo modo. También puedes restablecer o eliminar el identificador de publicidad, o desactivar los anuncios personalizados, en los ajustes del sistema Android. Base jurídica (RGPD): tu consentimiento (art. 6.1.a). El contenido publicitario se limita a material apto para público general (PG o inferior).
+
+## 6. Compras
 
 Las suscripciones a MyGymOn Pro las gestiona Google Play. Google procesa los datos de pago; nosotros no los vemos. Solo recibimos el estado de la suscripción.
 
-## 6. Conservación
+## 7. Conservación
 
 Los datos de amigos se conservan hasta que elimines tu cuenta. Después se borran tu perfil, alias, estadísticas y vínculos de amistad. Los ánimos que enviaste permanecen en los perfiles de los destinatarios sin tu nombre (solo queda un identificador técnico) y desaparecen cuando el destinatario elimina su cuenta.
 
-## 7. Tus derechos
+## 8. Tus derechos
 
 Puedes solicitar una copia de tus datos, corregirlos, eliminar tu cuenta, limitar u oponerte al tratamiento y presentar una reclamación ante la autoridad de protección de datos de tu país. Puedes eliminar la cuenta en la app o por correo (consulta [Eliminar cuenta]({{ '/delete-account/' | relative_url }})). Consultas: [{{ site.contact_email }}](mailto:{{ site.contact_email }}).
 
-## 8. Menores
+## 9. Menores
 
 La app no está dirigida a menores de 16 años y no recogemos sus datos de forma consciente.
 
-## 9. Terceros
+## 10. Terceros
 
-Google LLC (Firebase Authentication, Cloud Firestore, Google Play) trata los datos según sus propias condiciones y política de privacidad. Google puede tratar datos en la UE y en otros países, incluido EE. UU., con cláusulas contractuales tipo.
+Google LLC (Firebase Authentication, Cloud Firestore, Google Play) trata los datos según sus propias condiciones y política de privacidad. Google puede tratar datos en la UE y en otros países, incluido EE. UU., con cláusulas contractuales tipo. Google AdMob y la User Messaging Platform de Google tratan datos de publicidad y de consentimiento como se describe en la sección 5.
 
-## 10. Cambios
+## 11. Cambios
 
 Si esta política cambia, actualizaremos la fecha de arriba. Los cambios importantes se mostrarán en la app.
