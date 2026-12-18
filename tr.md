@@ -8,17 +8,17 @@ permalink: /tr/
 
 [Українська]({{ '/' | relative_url }}) · [English]({{ '/en/' | relative_url }}) · [Polski]({{ '/pl/' | relative_url }}) · [Deutsch]({{ '/de/' | relative_url }}) · [Español]({{ '/es/' | relative_url }}) · [Français]({{ '/fr/' | relative_url }}) · [Português (Brasil)]({{ '/pt-br/' | relative_url }}) · **Türkçe** · [Hesap silme]({{ '/delete-account/' | relative_url }})
 
-**Son güncelleme:** 15 Aralık 2026  
+**Son güncelleme:** 18 Aralık 2026  
 **Geliştirici:** {{ site.developer }}  
 **Veri soruları için iletişim:** [{{ site.contact_email }}](mailto:{{ site.contact_email }})
 
-Bu politika, MyGymOn Android uygulamasının (paket `com.gymflow.app`) hangi verileri işlediğini ve bu verilerle neler yapabileceğinizi açıklar.
+Bu politika, MyGymOn Android uygulamasının (paket `com.mygymon.app`) hangi verileri işlediğini ve bu verilerle neler yapabileceğinizi açıklar.
 
 ## 1. Özet
 
 - Antrenmanlarınız, programlarınız, kilonuz ve profiliniz **yalnızca telefonunuzda saklanır**.
 - Google ile giriş **yalnızca arkadaş özellikleri için** gereklidir (sıralama, istekler, tezahüratlar). Uygulama bunsuz da tam çalışır.
-- Ücretsiz sürüm **Google AdMob reklamları** gösterir (antrenman sırasında asla). Yıllık **MyGymOn Pro** aboneliği bunları kaldırır. Yasanın gerektirdiği yerlerde onayınızı isteriz. Bkz. bölüm 5.
+- Ücretsiz sürüm **Google AdMob reklamları** gösterir (antrenman sırasında asla). **MyGymOn Pro** aboneliği (aylık veya yıllık) bunları kaldırır. Yasanın gerektirdiği yerlerde onayınızı isteriz. Bkz. bölüm 5.
 - Verilerinizi satmayız.
 
 ## 2. Cihazınızda kalan veriler
@@ -53,7 +53,7 @@ Hukuki dayanak (GDPR/KVKK): giriş yaparak kullanmayı seçtiğiniz özelliğin 
 
 ## 5. Reklamlar ve onay
 
-Ücretsiz sürüm **Google AdMob** reklamları gösterir: göz atma ekranlarında bannerlar (antrenman sırasında asla), Geçmiş ve İlerleme ekranlarında yerel kartlar, bazı Pro özelliklerini 24 saat açan isteğe bağlı ödüllü video ve tamamlanmış bir antrenmandan sonra görünebilen tam ekran reklam. Yıllık **MyGymOn Pro** aboneliği tüm reklamları kaldırır.
+Ücretsiz sürüm **Google AdMob** reklamları gösterir: göz atma ekranlarında bannerlar (antrenman sırasında asla), Geçmiş ve İlerleme ekranlarında yerel kartlar, bazı Pro özelliklerini 24 saat açan isteğe bağlı ödüllü video ve tamamlanmış bir antrenmandan sonra görünebilen tam ekran reklam. **MyGymOn Pro** aboneliği (aylık veya yıllık) tüm reklamları kaldırır.
 
 Reklamları göstermek ve ölçmek için Google AdMob ve ortakları cihazınızın reklam kimliğini, IP adresini (yaklaşık konum), cihaz ve uygulama bilgilerini, reklam etkileşimlerini ve tanılama verilerini toplayıp işleyebilir. Reklamverenlere antrenmanlarınıza, profilinize, kilonuza veya arkadaş verilerinize erişim vermeyiz.
 

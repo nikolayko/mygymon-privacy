@@ -8,17 +8,17 @@ permalink: /en/
 
 [Українська]({{ '/' | relative_url }}) · **English** · [Polski]({{ '/pl/' | relative_url }}) · [Deutsch]({{ '/de/' | relative_url }}) · [Español]({{ '/es/' | relative_url }}) · [Français]({{ '/fr/' | relative_url }}) · [Português (Brasil)]({{ '/pt-br/' | relative_url }}) · [Türkçe]({{ '/tr/' | relative_url }}) · [Account deletion]({{ '/delete-account/' | relative_url }})
 
-**Last updated:** 15 December 2026  
+**Last updated:** 18 December 2026  
 **Developer:** {{ site.developer }}  
 **Contact for data questions:** [{{ site.contact_email }}](mailto:{{ site.contact_email }})
 
-This policy explains what data the MyGymOn Android app (package `com.gymflow.app`) processes and what you can do with it.
+This policy explains what data the MyGymOn Android app (package `com.mygymon.app`) processes and what you can do with it.
 
 ## 1. Summary
 
 - Your workouts, programs, weight and profile are **stored only on your phone**.
 - Signing in with Google is needed **only for the friends features** (ranking, requests, cheers). The app works fully without it.
-- The free version shows **ads from Google AdMob** (never during a workout). The yearly **MyGymOn Pro** subscription removes them. We ask for your consent where the law requires it. See section 5.
+- The free version shows **ads from Google AdMob** (never during a workout). The **MyGymOn Pro** subscription (monthly or yearly) removes them. We ask for your consent where the law requires it. See section 5.
 - We do not sell your data.
 
 ## 2. Data that stays on your device
@@ -53,7 +53,7 @@ Legal basis (GDPR): providing the feature you choose to use by signing in (Art. 
 
 ## 5. Advertising and consent
 
-The free version shows ads served by **Google AdMob**: banners on browse screens (never during a workout), native cards in History and Progress, an optional rewarded video that unlocks some Pro features for 24 hours, and an interstitial ad that may appear after a finished workout. The yearly **MyGymOn Pro** subscription removes all ads.
+The free version shows ads served by **Google AdMob**: banners on browse screens (never during a workout), native cards in History and Progress, an optional rewarded video that unlocks some Pro features for 24 hours, and an interstitial ad that may appear after a finished workout. The **MyGymOn Pro** subscription (monthly or yearly) removes all ads.
 
 To serve and measure ads, Google AdMob and its partners may collect and process your device's advertising ID, IP address (approximate location), device and app information, ad interactions and diagnostics. We do not give advertisers access to your workouts, profile, weight or friends data.
 

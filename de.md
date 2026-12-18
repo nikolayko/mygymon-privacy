@@ -8,17 +8,17 @@ permalink: /de/
 
 [Українська]({{ '/' | relative_url }}) · [English]({{ '/en/' | relative_url }}) · [Polski]({{ '/pl/' | relative_url }}) · **Deutsch** · [Español]({{ '/es/' | relative_url }}) · [Français]({{ '/fr/' | relative_url }}) · [Português (Brasil)]({{ '/pt-br/' | relative_url }}) · [Türkçe]({{ '/tr/' | relative_url }}) · [Konto löschen]({{ '/delete-account/' | relative_url }})
 
-**Zuletzt aktualisiert:** 15. Dezember 2026  
+**Zuletzt aktualisiert:** 18. Dezember 2026  
 **Entwickler:** {{ site.developer }}  
 **Kontakt bei Datenschutzfragen:** [{{ site.contact_email }}](mailto:{{ site.contact_email }})
 
-Diese Erklärung beschreibt, welche Daten die Android-App MyGymOn (Paket `com.gymflow.app`) verarbeitet und was du damit tun kannst.
+Diese Erklärung beschreibt, welche Daten die Android-App MyGymOn (Paket `com.mygymon.app`) verarbeitet und was du damit tun kannst.
 
 ## 1. Kurzfassung
 
 - Deine Workouts, Programme, dein Gewicht und dein Profil werden **nur auf deinem Handy gespeichert**.
 - Die Anmeldung mit Google ist **nur für die Freunde-Funktionen** nötig (Ranking, Anfragen, Anfeuern). Ohne sie funktioniert die App vollständig.
-- Die kostenlose Version zeigt **Werbung von Google AdMob** (nie während eines Trainings). Das Jahresabo **MyGymOn Pro** entfernt sie. Wo es gesetzlich vorgeschrieben ist, holen wir deine Einwilligung ein. Siehe Abschnitt 5.
+- Die kostenlose Version zeigt **Werbung von Google AdMob** (nie während eines Trainings). Das Abo **MyGymOn Pro** (monatlich oder jährlich) entfernt sie. Wo es gesetzlich vorgeschrieben ist, holen wir deine Einwilligung ein. Siehe Abschnitt 5.
 - Wir verkaufen deine Daten nicht.
 
 ## 2. Daten, die auf dem Gerät bleiben
@@ -53,7 +53,7 @@ Rechtsgrundlage (DSGVO): Bereitstellung der Funktion, die du mit der Anmeldung n
 
 ## 5. Werbung und Einwilligung
 
-Die kostenlose Version zeigt Werbung von **Google AdMob**: Banner auf Übersichtsbildschirmen (nie während eines Trainings), native Karten in Verlauf und Fortschritt, ein optionales Belohnungsvideo, das einige Pro-Funktionen für 24 Stunden freischaltet, und eine Vollbildanzeige, die nach einem beendeten Training erscheinen kann. Das Jahresabo **MyGymOn Pro** entfernt jede Werbung.
+Die kostenlose Version zeigt Werbung von **Google AdMob**: Banner auf Übersichtsbildschirmen (nie während eines Trainings), native Karten in Verlauf und Fortschritt, ein optionales Belohnungsvideo, das einige Pro-Funktionen für 24 Stunden freischaltet, und eine Vollbildanzeige, die nach einem beendeten Training erscheinen kann. Das Abo **MyGymOn Pro** (monatlich oder jährlich) entfernt jede Werbung.
 
 Um Werbung auszuspielen und zu messen, können Google AdMob und seine Partner die Werbe-ID deines Geräts, die IP-Adresse (ungefährer Standort), Geräte- und App-Informationen, Werbeinteraktionen und Diagnosedaten erheben und verarbeiten. Werbetreibende erhalten keinen Zugriff auf deine Trainings, dein Profil, dein Gewicht oder Freundedaten.
 
